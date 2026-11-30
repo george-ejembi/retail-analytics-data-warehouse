@@ -1,0 +1,11 @@
+RETAIL ANALYTICS SAMPLE DATASET
+Customers: 100
+Products: 20
+Orders: 500
+Order items: 1288
+Payments: 407
+Completed orders: 407
+Cancelled orders: 47
+Pending orders: 46
+Completed-order revenue: 99,669,491.03
+Note: results are generated from the included deterministic synthetic CSV data.

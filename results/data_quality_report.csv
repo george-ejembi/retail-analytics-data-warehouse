@@ -1,0 +1,7 @@
+check,records_checked,exceptions
+customers_unique_primary_key,100,0
+products_unique_primary_key,20,0
+orders_unique_primary_key,500,0
+order_items_valid_order_and_product_fk,1288,0
+payments_valid_order_fk,407,0
+orders_with_valid_status,500,0
